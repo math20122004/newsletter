@@ -1,5 +1,12 @@
+import ArticleList from "./components/ArticleList"
+import Header from "./components/Header"
+
 const App = () => {
-  return <h1>Hello World!</h1>
+  return (
+  <>
+    <Header /> 
+    <ArticleList />
+  </>)
 }
 
 export default App
